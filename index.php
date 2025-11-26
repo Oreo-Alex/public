@@ -7,4 +7,6 @@
     <p>Address</p>
     <input type="text" name="Address">
     <button type="submit">Add</button>
+    <input type="number" name="Year_of_registration">
+    <button type="submit">Add</button>
 </form>
